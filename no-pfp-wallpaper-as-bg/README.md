@@ -1,0 +1,1 @@
+Just copy the files on the specific folder of your caelestia install
